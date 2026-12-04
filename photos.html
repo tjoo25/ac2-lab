@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Fieldwork, conferences and events from the Aerosol, Atmospheric &amp; Climate Chemistry Lab.">
+<title>Fieldwork and Event Photos · (AC)² Lab</title>
+<style>
+:root {
+  --ink:#16252c; --muted:#52616a; --paper:#fbfaf7; --line:#dcded8;
+  --brand:#8f1838; --deep:#17282f; --accent:#fac6b3;
+  font-family:Inter, "Helvetica Neue", Arial, sans-serif; color:var(--ink); background:var(--paper);
+}
+*, *::before, *::after { box-sizing:border-box }
+html { scroll-behavior:smooth }
+body { margin:0; line-height:1.6 }
+a { color:inherit }
+a:focus-visible, summary:focus-visible { outline:3px solid #b85c7b; outline-offset:5px }
+h1,h2,h3,p,figure { margin:0 }
+img { display:block; width:100%; height:100%; object-fit:cover }
+.wrap { width:min(1280px, calc(100% - 112px)); margin-inline:auto }
+.skip { position:absolute; z-index:10; top:12px; left:12px; transform:translateY(-150%); background:white; padding:10px }
+.skip:focus { transform:none }
+.header { background:var(--paper); border-bottom:1px solid var(--line) }
+.header-inner { min-height:77px; display:flex; align-items:center; justify-content:space-between; gap:22px }
+.brand { text-decoration:none; display:flex; align-items:center; gap:13px; flex:none }
+.brand-logo { width:62px; height:64px; flex:none; object-fit:contain; mix-blend-mode:multiply }
+.brand-text { display:grid; line-height:1.25 }
+.brand-text strong { font-size:1.03rem; letter-spacing:-.015em }
+.brand-text small { font-size:.81rem; color:var(--muted); margin-top:3px }
+.nav { display:flex; gap:clamp(12px,2.2vw,34px); align-items:center; font-size:.9rem; font-weight:650 }
+.nav a,.mobile a { text-decoration:none }
+.nav a:hover,.mobile a:hover,.text-link:hover { color:var(--brand); text-decoration:underline; text-underline-offset:4px }
+.join-nav { padding:8px 16px; border:1px solid #b796a1; color:var(--brand); border-radius:4px }
+.mobile { display:none }
+.hero { position:relative; isolation:isolate; color:white; background:#263946; overflow:hidden }
+.hero-photo,.hero::after { position:absolute; inset:0; z-index:-1 }
+.hero-photo { object-position:center 54%; filter:saturate(.82) }
+.hero::after { content:""; background:linear-gradient(90deg,rgba(15,29,41,.94) 0%,rgba(15,29,41,.82) 35%,rgba(15,29,41,.37) 71%,rgba(15,29,41,.12) 100%),linear-gradient(0deg,rgba(15,29,41,.48),transparent 35%) }
+.hero-content { min-height:550px; padding:80px 0 91px; display:flex; flex-direction:column; justify-content:center; align-items:flex-start }
+.kicker { font-size:.82rem; font-weight:750; letter-spacing:.14em; text-transform:uppercase; color:var(--brand) }
+.hero .kicker { color:var(--accent); display:flex; gap:12px; align-items:center }
+.hero .kicker::before { content:""; width:26px; height:1px; background:currentColor }
+h1,h2 { font-family:Georgia, "Times New Roman", serif; font-weight:400; line-height:1.04; letter-spacing:-.042em }
+h1 { font-size:clamp(3rem,6.3vw,6.1rem); max-width:830px; margin:21px 0 20px }
+.hero-desc { color:#f1f2f2; max-width:520px; font-size:clamp(1.02rem,1.45vw,1.24rem); line-height:1.58 }
+.actions { display:flex; flex-wrap:wrap; gap:11px; margin-top:31px }
+.btn { display:inline-flex; align-items:center; min-height:45px; border:1px solid transparent; padding:10px 18px; border-radius:4px; text-decoration:none; font-weight:700; font-size:.9rem; transition:background .18s,color .18s }
+.btn-light { background:#fff7f0; color:#391e27 }
+.btn-light:hover { background:#f4d9cd }
+.btn-outline { color:white; border-color:#b6bbc0; background:#17282f52 }
+.btn-outline:hover { background:#ffffff23 }
+.photo-credit { position:absolute; right:max(24px, calc((100% - 1280px)/2)); bottom:15px; font-size:.79rem; color:#f1f1f0; text-shadow:0 1px 6px #111 }
+.photo-credit a { text-underline-offset:3px }
+.section { padding:65px 0 72px }
+.section-head { display:flex; align-items:end; justify-content:space-between; gap:35px; margin-bottom:31px }
+h2 { font-size:clamp(2.35rem,4.4vw,4rem); margin-top:7px }
+.section-head p:last-child { max-width:410px; color:var(--muted) }
+.research-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-top:1px solid var(--line); border-bottom:1px solid var(--line) }
+.topic { padding:24px 24px 25px; min-width:0; min-height:197px; display:flex; flex-direction:column; align-items:flex-start }
+.topic:first-child { padding-left:0 }
+.topic + .topic { border-left:1px solid var(--line) }
+.topic-symbol { font-family:Georgia,serif; font-size:1.08rem; color:var(--brand); font-weight:700; border-bottom:1px solid #d7b3bf; min-width:42px; padding-bottom:3px; margin-bottom:12px }
+h3 { font-size:clamp(1.1rem,1.55vw,1.42rem); line-height:1.28; letter-spacing:-.024em }
+.topic p { margin-top:8px; color:var(--muted); max-width:35ch }
+.text-link { text-decoration:none; border-bottom:1px solid #bc8d9d; color:var(--brand); font-weight:700; font-size:.92rem }
+.project-link { margin-top:22px }
+.work { background:#f1f1ec; border-block:1px solid var(--line) }
+.work-grid { display:grid; grid-template-columns:1fr 1fr; gap:clamp(36px,7vw,105px) }
+.work h2 { margin-bottom:23px }
+.entry { padding:17px 0 19px; border-top:1px solid #d7d9d1; display:grid; gap:5px }
+.entry time,.entry .journal { color:var(--muted); font-size:.85rem; font-weight:600 }
+.entry h3 a { text-decoration:none }
+.entry h3 a:hover { color:var(--brand); text-decoration:underline; text-underline-offset:4px }
+.entry p { color:var(--muted); font-size:.96rem }
+.contact { background:var(--deep); color:white }
+.contact .kicker { color:var(--accent) }
+.contact-inner { min-height:215px; display:grid; grid-template-columns:1fr minmax(240px,420px); gap:34px; align-items:center; padding-block:37px }
+.contact p:last-of-type { color:#dfe7e7; margin-top:8px }
+.contact a { text-underline-offset:4px }
+.footer { background:var(--deep); color:#dfe7e7; border-top:1px solid #ffffff29 }
+.footer-grid { display:grid; grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,.85fr); gap:30px; padding-block:34px }
+.footer h2 { font:700 1rem/1.35 Inter, "Helvetica Neue", Arial, sans-serif; letter-spacing:0; margin:0 0 10px; color:#fff }
+.footer .footer-name { font:400 1.65rem/1.15 Georgia, "Times New Roman", serif; letter-spacing:-.025em }
+.footer p,.footer li { font-size:.92rem }
+.footer p + p { margin-top:6px }
+.footer ul { list-style:none; margin:0; padding:0; display:grid; gap:5px }
+.footer a { text-decoration-color:#ffffff66; text-underline-offset:4px; overflow-wrap:anywhere }
+.footer a:hover { color:var(--accent); text-decoration-color:currentColor }
+.footer a:focus-visible { outline-color:var(--accent) }
+.footer-bottom { display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px 20px; border-top:1px solid #ffffff29; padding-block:17px }
+.footer-bottom p,.footer-bottom a { font-size:.85rem }
+@media(max-width:1000px) { .wrap { width:calc(100% - 64px) } }
+@media(max-width:780px) {
+  .wrap { width:calc(100% - 42px) }
+  .header-inner { min-height:67px }
+  .brand-logo { width:49px; height:51px }
+  .footer-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; padding-block:27px }
+  .footer-identity { grid-column:1 / -1 }
+  .nav { display:none }
+  .mobile { display:block; position:relative }
+  .mobile summary { cursor:pointer; font-weight:700; color:var(--brand); padding:8px; }
+  .mobile nav { position:absolute; top:100%; right:0; z-index:2; background:var(--paper); width:185px; display:grid; gap:12px; border:1px solid var(--line); padding:17px; box-shadow:0 6px 18px #15252c20 }
+  .hero-content { min-height:505px; padding:68px 0 81px }
+  .hero-photo { object-position:60% center }
+  .hero::after { background:linear-gradient(90deg,#0f1d29eb,#0f1d299e 80%),linear-gradient(0deg,#0f1d2988,transparent 30%) }
+  .section { padding:47px 0 53px }
+  .section-head { display:block; margin-bottom:24px }
+  .section-head > p:last-child { margin-top:12px }
+  .research-grid,.work-grid,.contact-inner { grid-template-columns:1fr }
+  .topic,.topic:first-child { padding:19px 0; min-height:0 }
+  .topic + .topic { border-left:0; border-top:1px solid var(--line) }
+  .contact-inner { gap:18px }
+}
+@media (max-width:420px) { .footer-grid { grid-template-columns:1fr } }
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto } }
+
+.nav [aria-current="page"], .mobile [aria-current="page"] { color:var(--brand); text-decoration:underline; text-underline-offset:6px }
+.page-hero { padding:68px 0 54px; background:var(--deep); color:white; border-top:3px solid var(--brand) }
+.page-hero .kicker { color:var(--accent) }
+.page-hero h1 { margin:13px 0 15px; font-size:clamp(3.2rem,6.5vw,6rem) }
+.page-hero p:last-child { font-size:clamp(1.02rem,1.5vw,1.2rem); max-width:66ch; color:#e4e9e9 }
+.section-nav { display:flex; flex-wrap:wrap; gap:9px 23px; padding-block:19px; border-bottom:1px solid var(--line) }
+.section-nav a { color:var(--brand); font-weight:700; font-size:.91rem; text-decoration-thickness:1px; text-underline-offset:4px }
+.page-section { padding-block:36px; border-bottom:1px solid var(--line); scroll-margin-top:16px }
+.page-section:last-child { border-bottom:0; padding-bottom:62px }
+.page-section h2 { margin:0 0 22px; font-size:clamp(2.15rem,4.2vw,3.7rem) }
+.page-section .subheading { margin:24px 0 12px }
+.page-section p:not(.meta) { max-width:76ch }
+.meta { font-size:.92rem; font-weight:650; color:var(--muted) }
+.page-section p + p { margin-top:8px }
+.page-section .link-row { display:flex; gap:8px 18px; flex-wrap:wrap; margin-top:16px }
+.panel { padding:24px 26px; background:#f1f1ec; border:1px solid var(--line); border-top:2px solid var(--brand) }
+.panel h3 { font-size:1.65rem; margin-bottom:5px }
+.panel .meta { margin-bottom:12px }
+.grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px }
+.grid-two { grid-template-columns:repeat(2,minmax(0,1fr)) }
+.card { border:1px solid var(--line); padding:18px 19px; min-width:0 }
+.card h3 { margin-bottom:7px }
+.card p:not(.meta) { color:var(--muted) }
+.plain-list { padding-left:1.2em; margin:.65rem 0 0 }
+.plain-list li + li { margin-top:5px }
+.research-list { display:grid; gap:14px }
+.research-area { padding:19px 0 5px; border-top:1px solid var(--line) }
+.research-area h3 { margin-bottom:7px }
+.rows { list-style:none; padding:0; margin:0 }
+.rows > li { border-top:1px solid var(--line); padding:17px 0; overflow-wrap:anywhere }
+.rows h3 { margin:3px 0 4px }
+.rows h3 a { text-decoration:none }
+.rows h3 a:hover { text-decoration:underline; text-underline-offset:4px; color:var(--brand) }
+.news-row { display:grid; grid-template-columns:minmax(143px,17%) 1fr; gap:12px 24px; align-items:baseline }
+.news-row h3 { margin-top:0 }
+.news-row .text-link { display:inline-block; margin-top:6px }
+.year-heading { margin:28px 0 10px; color:var(--brand) }
+@media(max-width:900px) { .grid { grid-template-columns:repeat(2,minmax(0,1fr)) } }
+@media(max-width:580px) {
+  .page-hero { padding:45px 0 40px }
+  .grid, .grid-two, .news-row { grid-template-columns:1fr }
+  .news-row { gap:3px }
+  .panel { padding:18px }
+}
+
+.science-icon { display:block; width:56px; height:56px; padding:5px; margin:0 0 12px; color:var(--brand); background:#f4e9e3; border-radius:10px }
+.topic .science-icon { margin-bottom:10px }
+.member-portrait { display:block; width:clamp(108px, 14vw, 148px); height:auto; aspect-ratio:1; object-fit:cover; object-position:center 34%; border:1px solid var(--line); border-radius:5px; margin-bottom:14px; background:#e9e7e0 }
+.pi-profile { display:grid; grid-template-columns:minmax(0, 175px) minmax(0,1fr); gap:23px; align-items:start }
+.pi-profile .member-portrait { width:100%; max-width:175px; aspect-ratio:4 / 5; margin:0; object-position:center }
+.research-figures { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:14px; margin:17px 0 7px }
+.research-figure { border:1px solid var(--line); padding:12px 12px 10px; background:white; display:flex; flex-direction:column; gap:9px }
+.research-figure a.figure-image { display:block; height:clamp(195px,30vw,330px) }
+.research-figure img { width:100%; height:100%; object-fit:contain }
+.research-figure figcaption { font-size:.9rem; color:var(--muted); line-height:1.42 }
+.join-layout { display:grid; grid-template-columns:minmax(260px,.85fr) minmax(0,1.35fr); gap:clamp(20px,5vw,64px); align-items:start }
+.join-details { display:grid; gap:23px }
+.join-visit h3 { margin:0 0 8px }
+.join-visit address { font-style:normal; margin-bottom:14px }
+.join-map { min-width:0 }
+.join-map iframe { display:block; width:100%; height:clamp(315px,45vw,450px); border:1px solid var(--line); border-radius:5px; background:#f1f1ec }
+.join-map p { margin-top:10px }
+@media(max-width:740px) { .join-layout { grid-template-columns:1fr } }
+@media(max-width:540px) { .pi-profile { grid-template-columns:1fr; gap:16px } }
+
+.event-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px }
+.event-card { border:1px solid var(--line); padding:16px; min-width:0 }
+.event-photo-set { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr)); gap:8px; margin-bottom:12px }
+.event-photo-set a { display:block }
+.event-photo-set img { height:auto; aspect-ratio:4/3; object-fit:contain; background:#ede9e2 }
+.event-card h3 { margin:6px 0 }
+@media(max-width:720px) { .event-grid { grid-template-columns:1fr } }
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <div class="wrap header-inner">
+    <a href="index.html" class="brand" aria-label="AC squared Lab home">
+      <img class="brand-logo" src="images/ac2-logo.webp" alt="" width="1376" height="1422">
+      <span class="brand-text"><strong>(AC)² Lab</strong><small>Korea University</small></span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="research.html">Research</a>
+      <a href="people.html">People</a>
+      <a href="publications.html">Publications</a>
+      <a href="news.html">News</a>
+      <a class="join-nav" href="join.html">Join Us</a>
+    </nav>
+    <details class="mobile">
+      <summary>Menu</summary>
+      <nav aria-label="Mobile navigation">
+        <a href="research.html">Research</a>
+        <a href="people.html">People</a>
+        <a href="publications.html">Publications</a>
+        <a href="news.html">News</a>
+        <a href="join.html">Join Us</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="wrap">
+      <p class="kicker">Korea University · (AC)² Lab</p>
+      <h1 id="page-title">Fieldwork and Event Photos</h1>
+      <p>Lab visits, conferences and group events.</p>
+    </div>
+  </section>
+  <div class="wrap">
+    <nav class="section-nav" aria-label="On this page">
+      <a href="people.html#group-photos">Back to People</a>
+      <a href="#events-2026">2026</a>
+      <a href="#events-2022">2022</a>
+    </nav>
+<section class="page-section" aria-labelledby="events-2026"><h2 id="events-2026">2026</h2><div class="event-grid"><article class="event-card"><div class="event-photo-set"><a href="images/kosae-2026-1.jpg" aria-label="Korean Society for Atmospheric Environment Annual Meeting / photo 1"><img src="images/kosae-2026-1.jpg" alt="Korean Society for Atmospheric Environment Annual Meeting" loading="lazy" decoding="async"></a><a href="images/kosae-2026-2.jpg" aria-label="Korean Society for Atmospheric Environment Annual Meeting / photo 2"><img src="images/kosae-2026-2.jpg" alt="Korean Society for Atmospheric Environment Annual Meeting" loading="lazy" decoding="async"></a></div><time class="meta" datetime="2026-10">October 2026</time><h3>Korean Society for Atmospheric Environment Annual Meeting</h3><p>Heeseong received an honorable mention in the student presentation competition.</p></article><article class="event-card"><div class="event-photo-set"><a href="images/kms-2026-1.jpg" aria-label="Korean Meteorological Society Annual Meeting / photo 1"><img src="images/kms-2026-1.jpg" alt="Korean Meteorological Society Annual Meeting" loading="lazy" decoding="async"></a><a href="images/kms-2026-2.jpg" aria-label="Korean Meteorological Society Annual Meeting / photo 2"><img src="images/kms-2026-2.jpg" alt="Korean Meteorological Society Annual Meeting" loading="lazy" decoding="async"></a></div><time class="meta" datetime="2026-10">October 2026</time><h3>Korean Meteorological Society Annual Meeting</h3><p>Heesun received the Best Poster Presentation Award.</p></article><article class="event-card"><div class="event-photo-set"><a href="images/kofst-2026-1.jpg" aria-label="KOFST 60th anniversary commendation / photo 1"><img src="images/kofst-2026-1.jpg" alt="KOFST 60th anniversary commendation" loading="lazy" decoding="async"></a></div><time class="meta" datetime="2026-09">September 2026</time><h3>KOFST 60th anniversary commendation</h3><p>Dr. Joo received a commendation from the Deputy Prime Minister and Minister of Science and ICT.</p></article><article class="event-card"><div class="event-photo-set"><a href="images/yale-2026-1.jpg" aria-label="Aerosol analysis at Yale University / photo 1"><img src="images/yale-2026-1.jpg" alt="Aerosol analysis at Yale University" loading="lazy" decoding="async"></a></div><time class="meta" datetime="2026-07">July 2026</time><h3>Aerosol analysis at Yale University</h3><p>Heeseong and Dr. Joo analyzed organic aerosol samples collected in Korea and Thailand in 2024.</p></article><article class="event-card"><div class="event-photo-set"><a href="images/bukhansan-2026-1.jpg" aria-label="Bukhansan Dulle-gil Trail / photo 1"><img src="images/bukhansan-2026-1.jpg" alt="Bukhansan Dulle-gil Trail" loading="lazy" decoding="async"></a></div><time class="meta" datetime="2026-04">April 2026</time><h3>Bukhansan Dulle-gil Trail</h3><p>Lab outing in Seoul.</p></article><article class="event-card"><div class="event-photo-set"><a href="images/joint-dinner-2026-1.jpg" aria-label="Joint lab dinner / photo 1"><img src="images/joint-dinner-2026-1.jpg" alt="Joint lab dinner" loading="lazy" decoding="async"></a></div><time class="meta" datetime="2026-03">March 2026</time><h3>Joint lab dinner</h3><p>Dinner with members of the Atmospheric Chemistry Lab.</p></article><article class="event-card"><div class="event-photo-set"><a href="images/cityu-2026-1.jpg" aria-label="Visit to City University of Hong Kong / photo 1"><img src="images/cityu-2026-1.jpg" alt="Visit to City University of Hong Kong" loading="lazy" decoding="async"></a><a href="images/cityu-2026-2.jpg" aria-label="Visit to City University of Hong Kong / photo 2"><img src="images/cityu-2026-2.jpg" alt="Visit to City University of Hong Kong" loading="lazy" decoding="async"></a></div><time class="meta" datetime="2026-01">January 2026</time><h3>Visit to City University of Hong Kong</h3><p>Dr. Joo gave a talk and discussed future collaboration.</p></article></div></section>
+<section class="page-section" aria-labelledby="events-2022"><h2 id="events-2022">2022</h2><div class="event-grid"><article class="event-card"><div class="event-photo-set"><a href="images/gentner-2022-1.png" aria-label="Gentner Group outing to New York City / photo 1"><img src="images/gentner-2022-1.png" alt="Gentner Group outing to New York City" loading="lazy" decoding="async"></a></div><time class="meta" datetime="2022-09">September 2022</time><h3>Gentner Group outing to New York City</h3></article><article class="event-card"><div class="event-photo-set"><a href="images/ng-group-2022-1.png" aria-label="Last day with the Ng Group / photo 1"><img src="images/ng-group-2022-1.png" alt="Last day with the Ng Group" loading="lazy" decoding="async"></a></div><time class="meta" datetime="2022-02">February 2022</time><h3>Last day with the Ng Group</h3></article></div></section>
+  </div>
+</main>
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <section class="footer-identity" aria-label="Lab affiliation">
+      <p>Aerosol, Atmospheric &amp; Climate Chemistry Lab</p>
+      <p><a href="https://ees.korea.ac.kr/">Department of Earth and Environmental Sciences</a><br><a href="https://www.korea.edu/">Korea University</a></p>
+      <p>Principal Investigator: Taekyu Joo, Ph.D.</p>
+    </section>
+    <section aria-labelledby="footer-contact">
+      <h2 id="footer-contact">Contact</h2>
+      <p><a href="mailto:taekyujoo@korea.ac.kr">taekyujoo@korea.ac.kr</a></p>
+    </section>
+    <section aria-labelledby="footer-profiles">
+      <h2 id="footer-profiles">Research profiles</h2>
+      <ul>
+        <li><a href="https://scholar.google.com/citations?user=dBlyn0YAAAAJ&amp;hl=en">Google Scholar</a></li>
+        <li><a href="https://orcid.org/0000-0002-8252-4232">ORCID</a></li>
+        <li><a href="https://www.researchgate.net/profile/Taekyu-Joo?ev=hdr_xprf">ResearchGate</a></li>
+      </ul>
+    </section>
+  </div>
+  <div class="wrap footer-bottom">
+    <a href="https://sites.google.com/view/airchemjoo/">Current lab website</a>
+  </div>
+</footer>
+<script>
+const mobileMenu = document.querySelector('.mobile');
+mobileMenu.addEventListener('click', (event) => {
+  if (event.target.closest('a')) mobileMenu.open = false;
+});
+mobileMenu.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && mobileMenu.open) {
+    mobileMenu.open = false;
+    mobileMenu.querySelector('summary').focus();
+  }
+});
+</script>
+</body>
+</html>
